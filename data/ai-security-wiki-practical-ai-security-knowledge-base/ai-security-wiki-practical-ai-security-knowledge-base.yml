@@ -1,0 +1,35 @@
+name: AI Security Wiki – Practical AI Security Knowledge Base
+description: A practical AI security knowledge base covering governance, risk
+  management, security controls, threat modeling, testing and regulatory
+  compliance.
+source_url: https://nachi065.github.io/AI-Security-Wiki/
+category:
+  - other-categories
+  - privacy
+  - soc-2
+  - iso-27001
+  - hipaa
+  - gdpr
+tags:
+  - automation
+  - privacy
+  - security
+  - compliance
+  - data protection
+  - vendor assessment
+  - AI-native
+  - audit-ready
+  - risk management
+  - multi-framework
+  - healthcare
+  - gdpr
+  - hipaa
+  - soc2
+  - iso27001
+  - SOC 2
+collections: []
+featured: false
+updated_at: 2026-11-04 04:49
+status: pending
+submitted_by: d0463af7-f435-4d95-8a57-422bdaf0577e
+submitted_at: 2026-11-04 04:49
